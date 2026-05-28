@@ -1,0 +1,8 @@
+{
+  "name": "slack-watchdog",
+  "description": "Monitor Slack channels for mentions of topics you care about and get notified. Built for grad students who need to track research discussions, deadlines, and lab updates across busy channels.",
+  "version": "1.0.0",
+  "author": {
+    "name": "KD Amanquarnor"
+  }
+}
